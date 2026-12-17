@@ -1,5 +1,6 @@
 # BS Scan - moviles autorizados
-# Una linea por movil:SJS8-3NUC
+# Una linea por movil: el CODIGO que sale en la app y un nombre para reconocerlo.
 # Para BLOQUEAR un movil, borra su linea o pon # delante.
 # Ejemplo:
 # K7P2-9QXM  Mi Samsung
+SJS8-3NUC Mi Samsung
